@@ -1,6 +1,6 @@
 # aml-synthetic-data
 
-[![CI](https://github.com/ara-avetisyan-git/aml-synthetic-data/actions/workflows/ci.yml/badge.svg)](https://github.com/ara-avetisyan-git/aml-synthetic-data/actions)
+[![CI](https://github.com/TectorAML/aml-synthetic-data/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/aml-synthetic-data/actions)
 
 A generator of **synthetic transaction data for an AML test bench**, modelled on a postal / payments operator with a
 nationwide branch network (pension payouts, utility payments, cash, domestic and international transfers).
@@ -18,7 +18,7 @@ toy data with no ground truth. This generator gives you:
 ## Quick start
 
 ```bash
-git clone https://github.com/ara-avetisyan-git/aml-synthetic-data.git
+git clone https://github.com/TectorAML/aml-synthetic-data.git
 cd aml-synthetic-data
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
@@ -76,9 +76,9 @@ write_dataset(world, "data")
 ```
 
 It pairs with the other repositories in this portfolio:
-[`alert-tuning-lab`](https://github.com/ara-avetisyan-git/alert-tuning-lab) tunes monitoring rules against this data, and the
+[`alert-tuning-lab`](https://github.com/TectorAML/alert-tuning-lab) tunes monitoring rules against this data, and the
 customer names (Latin and Armenian script) can be fed to
-[`hy-ru-en-name-matching`](https://github.com/ara-avetisyan-git/hy-ru-en-name-matching).
+[`hy-ru-en-name-matching`](https://github.com/TectorAML/hy-ru-en-name-matching).
 
 ## Honest limitations
 
